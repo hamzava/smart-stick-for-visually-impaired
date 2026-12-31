@@ -1,9 +1,4 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header.svg" width="100%" alt="Smart Stick. Helps visually impaired people avoid obstacles, and texts their location to a contact in an emergency.">
-</picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/header-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header.svg" width="100%" alt="Smart Stick. Helps visually impaired people avoid obstacles, and texts their location to a contact in an emergency."></picture>
 
 ## See it working
 
@@ -11,12 +6,7 @@
 
 <img src="assets/stick-sensors.jpg" width="520" alt="The two ultrasonic sensors mounted on the stick, angled slightly left and right">
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats.svg" width="100%" alt="First warning tone: 45 cm. Urgent warning tone: 30 cm. Texts a map link to a contact: 1 press. Cost of the main parts: £70.87.">
-</picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/stats-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats.svg" width="100%" alt="First warning tone: 45 cm. Urgent warning tone: 30 cm. Texts a map link to a contact: 1 press. Cost of the main parts: £70.87."></picture>
 
 ## What it does
 
