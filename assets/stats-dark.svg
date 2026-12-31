@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 142" width="840" height="142" role="img" aria-labelledby="t">
+<title id="t">First warning tone: 45 cm. Urgent warning tone: 30 cm. Texts a map link to a contact: 1 press. Cost of the main parts: £70.87.</title>
+<style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#F8F8FA}
+.b{font-weight:700}.s{fill:#C9C7D3}.i{fill:#1C1B29}
+.l{fill:none;stroke:#1C1B29;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.pulse{stroke:#FFF;stroke-dasharray:14 86;animation:run 2.4s linear infinite}
+.curve{stroke-dasharray:100;animation:draw 5s ease-out infinite}
+.type{animation:type 5s steps(12,end) infinite}
+.bits{animation:bits 3s linear infinite}
+.sweep{animation:sweep 4s ease-in-out infinite alternate}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+.turn{animation:turn 40s linear infinite}
+@keyframes drift{from{transform:translate(-14px,10px)}to{transform:translate(16px,-12px)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes draw{0%{stroke-dashoffset:100}55%,100%{stroke-dashoffset:0}}
+@keyframes type{0%{transform:scaleX(0)}35%,100%{transform:scaleX(1)}}
+@keyframes bits{to{transform:translateX(-96px)}}
+@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(var(--w))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g transform="translate(0.0 0)"><rect x="1" y="1" width="196" height="140"  rx="14" fill="#211F29" /><path d="M197 62V15A14 14 0 0 0 183 1H136A61 61 0 0 0 197 62Z" fill="#26465B"/><text class="b" x="20" y="54" font-size="34" style="fill:#7FD0FF">45 cm</text><text class="" x="20" y="82" font-size="16">First warning tone</text><path d="M20 124H178" stroke="#45424F" stroke-width="4" stroke-linecap="round"/><path class="sweep" style="--w:122px;animation-delay:0.0s" d="M20 124H56" stroke="#73CBFF" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(214.0 0)"><rect x="1" y="1" width="196" height="140"  rx="14" fill="#211F29" /><path d="M197 62V15A14 14 0 0 0 183 1H136A61 61 0 0 0 197 62Z" fill="#26465B"/><text class="b" x="20" y="54" font-size="34" style="fill:#7FD0FF">30 cm</text><text class="" x="20" y="82" font-size="16">Urgent warning tone</text><path d="M20 124H178" stroke="#45424F" stroke-width="4" stroke-linecap="round"/><path class="sweep" style="--w:122px;animation-delay:-0.9s" d="M20 124H56" stroke="#73CBFF" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(428.0 0)"><rect x="1" y="1" width="196" height="140"  rx="14" fill="#211F29" /><path d="M197 62V15A14 14 0 0 0 183 1H136A61 61 0 0 0 197 62Z" fill="#26465B"/><text class="b" x="20" y="54" font-size="34" style="fill:#7FD0FF">1 press</text><text class="" x="20" y="82" font-size="16">Texts a map link to</text><text class="" x="20" y="102" font-size="16">a contact</text><path d="M20 124H178" stroke="#45424F" stroke-width="4" stroke-linecap="round"/><path class="sweep" style="--w:122px;animation-delay:-1.8s" d="M20 124H56" stroke="#73CBFF" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(642.0 0)"><rect x="1" y="1" width="196" height="140"  rx="14" fill="#211F29" /><path d="M197 62V15A14 14 0 0 0 183 1H136A61 61 0 0 0 197 62Z" fill="#5A342F"/><text class="b" x="20" y="54" font-size="34" style="fill:#FF8D7A">£70.87</text><text class="" x="20" y="82" font-size="16">Cost of the main</text><text class="" x="20" y="102" font-size="16">parts</text><path d="M20 124H178" stroke="#45424F" stroke-width="4" stroke-linecap="round"/><path class="sweep" style="--w:122px;animation-delay:-2.7s" d="M20 124H56" stroke="#FF7D68" stroke-width="4" stroke-linecap="round"/></g>
+</svg>
