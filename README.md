@@ -10,7 +10,7 @@ Visually impaired individuals face difficulties in movement due to loss of visua
 The **Smart Stick** aims to partially overcome this challenge by integrating modern electronics into a traditional navigation tool.  
 
 Key features include:
-- **Obstacle detection** using an ultrasonic sensor.
+- **Obstacle detection** using two ultrasonic sensors, with different buzzer tones for left and right.
 - **Emergency SOS system** with GPS and GSM modules to send location data to a predefined contact.
 - **Lightweight and practical design**, based on Arduino Nano with ATmega328 microcontroller.
 
@@ -32,7 +32,7 @@ Key features include:
 
 ## ⚙️ Hardware Components
 - Arduino Nano (ATmega328)
-- Ultrasonic Sensor (HC-SR04)
+- 2 × Ultrasonic Sensors (HC-SR04)
 - GPS Module (NEO-6M)
 - GSM Module (SIM800L)
 - Push Button (for SOS trigger)
